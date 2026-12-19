@@ -1,0 +1,3 @@
+Data Science Educational Resources
+StrataScratch is a data science educational platform with over 1,000+ real interview questions from your favorite companies.
+
